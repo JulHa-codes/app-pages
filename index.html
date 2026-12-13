@@ -3,207 +3,99 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>JulHa-codes – Apps</title>
-<meta name="description" content="Foldernaut und PyKalkyl: native macOS-Apps zum Download.">
-<style>
-  :root{
-    --bg:#0f1114; --panel:#171a1f; --line:#262b33; --text:#e8eaed; --muted:#9aa3ad;
-    --accent:#7ee0c3; --accent-ink:#06261d;
-  }
-  *{box-sizing:border-box}
-  html{scroll-behavior:smooth}
-  body{margin:0;background:var(--bg);color:var(--text);
-    font:16px/1.6 -apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif}
-  a{color:var(--accent)}
-  .wrap{max-width:1080px;margin:0 auto;padding:0 24px}
-  header.top{position:sticky;top:0;z-index:5;background:rgba(15,17,20,.85);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
-  header.top .wrap{display:flex;align-items:center;justify-content:space-between;height:56px}
-  header.top strong{letter-spacing:.02em}
-  nav a{margin-left:20px;color:var(--muted);text-decoration:none;font-size:15px}
-  nav a:hover{color:var(--text)}
-  .hero{padding:72px 0 40px}
-  .hero h1{font-size:clamp(34px,6vw,56px);line-height:1.1;margin:0 0 14px}
-  .hero p{color:var(--muted);font-size:19px;max-width:620px;margin:0}
-  section.app{padding:56px 0;border-top:1px solid var(--line)}
-  .app-head{display:flex;gap:24px;align-items:center;flex-wrap:wrap}
-  .app-head img.icon{width:96px;height:96px;border-radius:22px;box-shadow:0 8px 30px rgba(0,0,0,.45)}
-  .app-head h2{margin:0;font-size:36px}
-  .tagline{color:var(--accent);margin:2px 0 0;font-weight:600}
-  .meta{color:var(--muted);font-size:14px;margin-top:6px}
-  .btn{display:inline-flex;align-items:center;gap:10px;background:var(--accent);color:var(--accent-ink);
-    font-weight:700;text-decoration:none;padding:13px 22px;border-radius:12px;transition:transform .15s, filter .15s}
-  .btn:hover{transform:translateY(-1px);filter:brightness(1.08)}
-  .btn.ghost{background:transparent;color:var(--text);border:1px solid var(--line);font-weight:600}
-  .actions{display:flex;gap:12px;flex-wrap:wrap;margin-left:auto}
-  .desc{display:grid;grid-template-columns:1.2fr 1fr;gap:40px;margin:36px 0}
-  .desc p{margin:0 0 14px;color:#cfd4da}
-  .desc ul{margin:0;padding:0;list-style:none}
-  .desc li{padding:9px 0 9px 28px;position:relative;border-bottom:1px solid var(--line);color:#cfd4da}
-  .desc li::before{content:"";position:absolute;left:4px;top:17px;width:10px;height:10px;border-radius:50%;background:var(--accent)}
-  .shots{display:grid;grid-template-columns:repeat(auto-fill,minmax(310px,1fr));gap:18px}
-  figure{margin:0;background:var(--panel);border:1px solid var(--line);border-radius:14px;overflow:hidden}
-  figure button{all:unset;display:block;cursor:zoom-in;width:100%}
-  figure img{display:block;width:100%;height:220px;object-fit:cover;object-position:top left;background:#000}
-  figcaption{padding:12px 16px;font-size:14px;color:var(--muted)}
-  figcaption b{color:var(--text);display:block;font-size:15px}
-  .note{margin-top:16px;color:var(--muted);font-size:14px}
-  footer{border-top:1px solid var(--line);padding:32px 0 56px;color:var(--muted);font-size:14px}
-  .lb{position:fixed;inset:0;background:rgba(0,0,0,.88);display:none;align-items:center;justify-content:center;z-index:20;padding:24px;cursor:zoom-out}
-  .lb.on{display:flex}
-  .lb img{max-width:100%;max-height:100%;border-radius:10px}
-  @media(max-width:760px){.desc{grid-template-columns:1fr}.actions{margin-left:0}nav{display:none}}
-</style>
+<title>JulHa-codes – Native macOS-Apps: Foldernaut und PyCalcura Studio</title>
+<meta name="description" content="Native macOS-Apps von Julian Hackh: der Dateimanager Foldernaut und die Python-Rechenumgebung PyCalcura Studio. Übersicht mit Details und Downloads.">
+<meta name="author" content="Julian Hackh">
+<meta name="robots" content="index, follow, max-image-preview:large">
+<meta name="theme-color" content="#0f1114">
+<link rel="canonical" href="https://julha-codes.github.io/app-pages/">
+<link rel="icon" type="image/png" href="assets/foldernaut/icon.png">
+<link rel="apple-touch-icon" href="assets/foldernaut/icon.png">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="JulHa-codes">
+<meta property="og:locale" content="de_DE">
+<meta property="og:title" content="JulHa-codes – Native macOS-Apps: Foldernaut und PyCalcura Studio">
+<meta property="og:description" content="Native macOS-Apps von Julian Hackh: der Dateimanager Foldernaut und die Python-Rechenumgebung PyCalcura Studio. Übersicht mit Details und Downloads.">
+<meta property="og:url" content="https://julha-codes.github.io/app-pages/">
+<meta property="og:image" content="https://julha-codes.github.io/app-pages/assets/foldernaut/dateifenster.jpg">
+<meta property="og:image:width" content="1800">
+<meta property="og:image:height" content="1062">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="stylesheet" href="assets/style.css">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebSite",
+      "name": "JulHa-codes",
+      "url": "https://julha-codes.github.io/app-pages/",
+      "inLanguage": "de",
+      "author": {
+        "@type": "Person",
+        "name": "Julian Hackh",
+        "url": "https://github.com/JulHa-codes"
+      }
+    },
+    {
+      "@type": "ItemList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Foldernaut",
+          "url": "https://julha-codes.github.io/app-pages/foldernaut/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "PyCalcura Studio",
+          "url": "https://julha-codes.github.io/app-pages/pycalcura-studio/"
+        }
+      ]
+    }
+  ]
+}
+</script>
 </head>
 <body>
 
 <header class="top">
   <div class="wrap">
-    <strong>JulHa-codes</strong>
-    <nav><a href="#foldernaut">Foldernaut</a><a href="#pykalkyl">PyKalkyl</a></nav>
+    <a class="brand" href="./">JulHa-codes</a>
+    <nav><a href="foldernaut/">Foldernaut</a><a href="pycalcura-studio/">PyCalcura Studio</a></nav>
   </div>
 </header>
 
 <main>
   <div class="wrap hero">
     <h1>Apps für den Mac.</h1>
-    <p>Native Programme, ohne Umwege gebaut. Hier findest du Beschreibungen, Screenshots und den Download der aktuellen Version.</p>
+    <p>Native Programme, ohne Umwege gebaut. Wähle ein Produkt für Beschreibung, Screenshots und Download.</p>
   </div>
-
-  <!-- ===== Foldernaut ===== -->
-  <section class="app" id="foldernaut">
-    <div class="wrap">
-      <div class="app-head">
-        <img class="icon" src="assets/foldernaut/icon.png" alt="Foldernaut-Symbol">
-        <div>
-          <h2>Foldernaut</h2>
-          <p class="tagline">Deine Dateien. Auf Kurs.</p>
-          <div class="meta">macOS 14 oder neuer</div>
-        </div>
-        <div class="actions">
-          <a class="btn" data-release="foldernaut" href="#">⬇ Download</a>
-        </div>
+  <div class="wrap products">
+    <article class="card" id="foldernaut">
+      <a href="foldernaut/" tabindex="-1" aria-hidden="true"><img src="assets/foldernaut/dateifenster.jpg" alt="Foldernaut mit zwei Dateifenstern" width="1800" height="1062" class="preview"></a>
+      <div class="body">
+        <div class="title"><img src="assets/foldernaut/icon.png" alt="Foldernaut-Symbol" width="256" height="256"><div><h2><a href="foldernaut/">Foldernaut</a></h2><div class="tagline">Deine Dateien. Auf Kurs.</div></div></div>
+        <p>Nativer Zwei-Fenster-Dateimanager mit Dateisuche, Speicherplatzanalyse, Git-Fenster und Texteditor.</p>
+        <div class="meta">macOS 14 oder neuer · Version 1.0.0</div>
+        <a class="btn" href="foldernaut/">Details zu Foldernaut →</a>
       </div>
-
-      <div class="desc">
-        <div>
-          <p>Foldernaut ist ein nativer Zwei-Fenster-Dateimanager mit heller oder dunkler SwiftUI-Oberfläche. Keine Webansicht, keine externen Bibliotheken.</p>
-          <p>Links und rechts navigierst du unabhängig durch deine Ordner und kopierst oder verschiebst mit F5 und F6 direkt ins andere Fenster – mit sichtbarem Fortschritt.</p>
-        </div>
-        <ul>
-          <li>Beliebig viele Tabs pro Fenster, Favoriten und Ordnerbaum</li>
-          <li>Mehrfachumbenennung mit Vorschau und regulären Ausdrücken</li>
-          <li>Dateisuche nach Name, Inhalt, Datum und Endung</li>
-          <li>Speicherplatzanalyse: Ordnerbaum, größte Dateien, interaktive Treemap und CSV-Export</li>
-          <li>Git-Fenster mit Commit-Graph, Diffs und Staging</li>
-          <li>Datei- und Ordnervergleich mit Merge-Hilfe</li>
-          <li>Integrierter Texteditor (F4) mit Syntax-Highlighting, Zeilennummern und Suche</li>
-          <li>Offline-Hilfe, helles und dunkles Design, Deutsch &amp; Englisch</li>
-        </ul>
+    </article>
+    <article class="card" id="pycalcura-studio">
+      <a href="pycalcura-studio/" tabindex="-1" aria-hidden="true"><img src="assets/pycalcura-studio/arbeitsbereich.jpg" alt="PyCalcura Studio mit Editor, Variablen und Konsole" width="650" height="552" class="preview"></a>
+      <div class="body">
+        <div class="title"><img src="assets/pycalcura-studio/icon.png" alt="PyCalcura-Studio-Symbol" width="256" height="256"><div><h2><a href="pycalcura-studio/">PyCalcura Studio</a></h2><div class="tagline">Wissenschaftliches Rechnen mit Python.</div></div></div>
+        <p>Native Umgebung für wissenschaftliches Rechnen: Editor, Konsole, Plots, symbolische Mathematik und Modellierung.</p>
+        <div class="meta">macOS 14 oder neuer · Version 0.1 · BSD-3-Clause</div>
+        <a class="btn" href="pycalcura-studio/">Details zu PyCalcura Studio →</a>
       </div>
-
-      <div class="shots">
-        <figure><button type="button"><img src="assets/foldernaut/dateifenster.jpg" alt="Foldernaut mit zwei Dateifenstern" loading="lazy"></button>
-          <figcaption><b>Zwei Fenster, ein Workflow</b>Favoriten, Ordnerbaum, Tabs und die mittlere Aktionsleiste.</figcaption></figure>
-        <figure><button type="button"><img src="assets/foldernaut/suche.jpg" alt="Dateisuche" loading="lazy"></button>
-          <figcaption><b>Dateisuche</b>Nach Name oder Inhalt, mit Filtern für Format, Datum und Tiefe.</figcaption></figure>
-        <figure><button type="button"><img src="assets/foldernaut/speicherplatz.jpg" alt="Speicherplatzanalyse mit Treemap" loading="lazy"></button>
-          <figcaption><b>Speicherplatzanalyse</b>Ordnergrößen als Baum und Treemap – sieh sofort, was Platz frisst.</figcaption></figure>
-        <figure><button type="button"><img src="assets/foldernaut/editor.jpg" alt="Integrierter Texteditor" loading="lazy"></button>
-          <figcaption><b>Integrierter Texteditor</b>Syntax-Highlighting, Zeilennummern und automatische Spracherkennung.</figcaption></figure>
-        <figure><button type="button"><img src="assets/foldernaut/git.jpg" alt="Git-Verlauf" loading="lazy"></button>
-          <figcaption><b>Git-Versionskontrolle</b>Branches, farbiger Commit-Graph und Diffs.</figcaption></figure>
-        <figure><button type="button"><img src="assets/foldernaut/vergleich.jpg" alt="Dateivergleich" loading="lazy"></button>
-          <figcaption><b>Dateivergleich</b>Blöcke in beide Richtungen übernehmen, einstellbare Regeln.</figcaption></figure>
-        <figure><button type="button"><img src="assets/foldernaut/hilfe.jpg" alt="Integrierte Hilfe" loading="lazy"></button>
-          <figcaption><b>Integrierte Hilfe</b>Durchsuchbare Tastenkürzel und Anleitungen, auch offline.</figcaption></figure>
-      </div>
-      <p class="note">Hinweis: Foldernaut ist noch nicht notarisiert. Beim ersten Start ggf. Rechtsklick → „Öffnen“.</p>
-    </div>
-  </section>
-
-  <!-- ===== PyKalkyl ===== -->
-  <section class="app" id="pykalkyl">
-    <div class="wrap">
-      <div class="app-head">
-        <img class="icon" src="assets/pykalkyl/icon.png" alt="PyKalkyl-Symbol">
-        <div>
-          <h2>PyKalkyl</h2>
-          <p class="tagline">Wissenschaftliches Rechnen mit Python.</p>
-          <div class="meta">macOS 14 oder neuer · Version 0.1 · BSD-3-Clause</div>
-        </div>
-        <div class="actions">
-          <a class="btn" data-release="pykalkyl" href="#">⬇ Download</a>
-          <a class="btn ghost" data-repo="pykalkyl" href="#">Quellcode</a>
-        </div>
-      </div>
-
-      <div class="desc">
-        <div>
-          <p>PyKalkyl ist eine native macOS-Umgebung für wissenschaftliches Rechnen. Editor, Konsole und Workspace teilen sich eine Python-Sitzung; dieselbe Laufzeit läuft auch ohne Oberfläche auf der Kommandozeile.</p>
-          <p>Über 2.000 numerische Befehle, Plots mit Zoom und Export sowie symbolische Mathematik auf Basis von SymPy.</p>
-        </div>
-        <ul>
-          <li>Skript-Editor mit Breakpoints, Step In/Over und Continue</li>
-          <li>Konsole mit Verlauf und Variablen-Browser zum Bearbeiten</li>
-          <li>Plots: Linien, Histogramme, Konturen, 3D-Flächen</li>
-          <li>Symbolische Mathematik: <code>diff</code>, <code>solve</code>, <code>dsolve</code>, <code>laplace</code> …</li>
-          <li>Blockdiagramm-Modellierung mit Simulation</li>
-          <li>GUI-Designer für eigene Python-Fenster</li>
-          <li>Optimizer Studio: Kurvenanpassung und Minimierung mit 24 Verfahren</li>
-          <li>Network Lab: neuronale Netze entwerfen, trainieren, validieren</li>
-          <li>Durchsuchbarer Funktionskatalog in der Hilfe</li>
-          <li>Headless-Modus: <code>./pykalkyl run skript.py</code></li>
-        </ul>
-      </div>
-
-      <div class="shots">
-        <figure><button type="button"><img src="assets/pykalkyl/arbeitsbereich.jpg" alt="PyKalkyl mit Editor, Variablen und Konsole" loading="lazy"></button>
-          <figcaption><b>Editor, Variablen, Konsole</b>Ein Skript ausführen und die Ergebnisse direkt prüfen.</figcaption></figure>
-        <figure><button type="button"><img src="assets/pykalkyl/modellierung.jpg" alt="Blockdiagramm-Editor mit Regelkreis" loading="lazy"></button>
-          <figcaption><b>Modellierung</b>Blockdiagramme mit Bibliothek, Validierung und Simulation – hier ein PI-Regelkreis.</figcaption></figure>
-        <figure><button type="button"><img src="assets/pykalkyl/gui-designer.jpg" alt="GUI-Designer" loading="lazy"></button>
-          <figcaption><b>GUI-Designer</b>Fenster per Drag &amp; Drop gestalten; der Designer schreibt ein Python-Skript mit Callbacks.</figcaption></figure>
-        <figure><button type="button"><img src="assets/pykalkyl/optimierung.jpg" alt="Optimizer Studio" loading="lazy"></button>
-          <figcaption><b>Optimierung</b>Modelle an Messdaten anpassen oder Zielfunktionen minimieren – mit Parametertabelle, Konfidenzintervallen und Residuen.</figcaption></figure>
-        <figure><button type="button"><img src="assets/pykalkyl/netzwerk-architektur.jpg" alt="Network Lab: Architektur" loading="lazy"></button>
-          <figcaption><b>Neuronale Netze</b>Schichten aus der Bibliothek zusammenstellen, Form und Parameterzahl sehen.</figcaption></figure>
-        <figure><button type="button"><img src="assets/pykalkyl/netzwerk-validierung.jpg" alt="Network Lab: Validierung" loading="lazy"></button>
-          <figcaption><b>Training &amp; Validierung</b>R², RMSE, Parity- und Residuenplots für Training, Validierung und Test.</figcaption></figure>
-        <figure><button type="button"><img src="assets/pykalkyl/plot.jpg" alt="Plot-Fenster" loading="lazy"></button>
-          <figcaption><b>Plot-Fenster</b>Zoomen, verschieben, Wertelabels, Fadenkreuz und Export.</figcaption></figure>
-        <figure><button type="button"><img src="assets/pykalkyl/grafiken.png" alt="Beispielgrafiken" loading="lazy"></button>
-          <figcaption><b>Grafiken</b>Signal, Verteilung, Konturen und Oberfläche in einer Abbildung.</figcaption></figure>
-      </div>
-    </div>
-  </section>
+    </article>
+  </div>
 </main>
 
 <footer>
   <div class="wrap">© 2026 Julian Hackh · Alle Downloads findest du jeweils auf der Release-Seite bei GitHub.</div>
 </footer>
-
-<div class="lb" id="lb"><img alt=""></div>
-
-<script>
-  // Hier anpassen, falls sich ein Repository-Name ändert.
-  const OWNER = "JulHa-codes";
-  const APPS = { foldernaut: "foldernaut-releases", pykalkyl: "PyKalkyl" };
-
-  document.querySelectorAll("[data-release]").forEach(a => {
-    a.href = `https://github.com/${OWNER}/${APPS[a.dataset.release]}/releases/latest`;
-    a.target = "_blank"; a.rel = "noopener";
-  });
-  document.querySelectorAll("[data-repo]").forEach(a => {
-    a.href = `https://github.com/${OWNER}/${APPS[a.dataset.repo]}`;
-    a.target = "_blank"; a.rel = "noopener";
-  });
-
-  const lb = document.getElementById("lb"), lbImg = lb.querySelector("img");
-  document.querySelectorAll("figure img").forEach(img => img.addEventListener("click", () => {
-    lbImg.src = img.src; lbImg.alt = img.alt; lb.classList.add("on");
-  }));
-  lb.addEventListener("click", () => lb.classList.remove("on"));
-  addEventListener("keydown", e => { if (e.key === "Escape") lb.classList.remove("on"); });
-</script>
 </body>
 </html>
