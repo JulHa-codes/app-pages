@@ -1,15 +1,39 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">
   <url>
     <loc>https://julha-codes.github.io/app-pages/</loc>
     <lastmod>2026-12-13</lastmod>
+    <xhtml:link rel="alternate" hreflang="de" href="https://julha-codes.github.io/app-pages/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://julha-codes.github.io/app-pages/en/"/>
   </url>
   <url>
     <loc>https://julha-codes.github.io/app-pages/foldernaut/</loc>
     <lastmod>2026-12-13</lastmod>
+    <xhtml:link rel="alternate" hreflang="de" href="https://julha-codes.github.io/app-pages/foldernaut/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://julha-codes.github.io/app-pages/en/foldernaut/"/>
   </url>
   <url>
     <loc>https://julha-codes.github.io/app-pages/pycalcura-studio/</loc>
     <lastmod>2026-12-13</lastmod>
+    <xhtml:link rel="alternate" hreflang="de" href="https://julha-codes.github.io/app-pages/pycalcura-studio/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://julha-codes.github.io/app-pages/en/pycalcura-studio/"/>
+  </url>
+  <url>
+    <loc>https://julha-codes.github.io/app-pages/en/</loc>
+    <lastmod>2026-12-13</lastmod>
+    <xhtml:link rel="alternate" hreflang="de" href="https://julha-codes.github.io/app-pages/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://julha-codes.github.io/app-pages/en/"/>
+  </url>
+  <url>
+    <loc>https://julha-codes.github.io/app-pages/en/foldernaut/</loc>
+    <lastmod>2026-12-13</lastmod>
+    <xhtml:link rel="alternate" hreflang="de" href="https://julha-codes.github.io/app-pages/foldernaut/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://julha-codes.github.io/app-pages/en/foldernaut/"/>
+  </url>
+  <url>
+    <loc>https://julha-codes.github.io/app-pages/en/pycalcura-studio/</loc>
+    <lastmod>2026-12-13</lastmod>
+    <xhtml:link rel="alternate" hreflang="de" href="https://julha-codes.github.io/app-pages/pycalcura-studio/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://julha-codes.github.io/app-pages/en/pycalcura-studio/"/>
   </url>
 </urlset>
